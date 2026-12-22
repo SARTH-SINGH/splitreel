@@ -1,0 +1,13 @@
+[
+  {
+    "chapter": "HOOK",
+    "mode": "broll",
+    "text": "Welcome to SplitReel. Clean split-screen videos built locally with zero API keys."
+  },
+  {
+    "chapter": "CHAPTER 1: HOW IT WORKS",
+    "mode": "split",
+    "image": "scene_01.jpg",
+    "text": "Pair any chapter illustration on the left with looping dark-graded B-roll footage on the right."
+  }
+]
